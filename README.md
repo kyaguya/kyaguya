@@ -53,8 +53,8 @@ Away from the terminal, I'm also getting back into drawing and visual art.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kyaguya&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kyaguya&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117" alt="Most used languages" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=kyaguya&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kyaguya&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=kyaguya&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak" />
 
