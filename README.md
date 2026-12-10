@@ -38,7 +38,7 @@ Away from the terminal, I'm also getting back into drawing and visual art.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,linux,ubuntu,bash,git,github,docker, vscode&theme=dark" alt="Technologies I'm exploring" />
+<img src="https://skillicons.dev/icons?i=python,linux,ubuntu,bash,git,github,docker,vscode&theme=dark" alt="Technologies I'm exploring" />
 
 </div>
 
@@ -48,8 +48,6 @@ Away from the terminal, I'm also getting back into drawing and visual art.
 | --- | --- |
 | [what-did-i-learned](https://github.com/kyaguya/what-did-i-learned) | Learning notes, technical references, and a personal knowledge base in progress. |
 | [CTFs](https://github.com/kyaguya/CTFs) | Write-ups and notes from CTF challenges. |
-| [Phishing-Analyzer](https://github.com/kyaguya/Phishing-Analyzer) | A project space for phishing analysis tooling. |
-| [Honeypot-Project](https://github.com/kyaguya/Honeypot-Project) | An early honeypot experiment. |
 
 ## GitHub activity
 
